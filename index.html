@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALO | Organic Growth Systems for Businesses | Alex Tchouangwa</title>
+  <meta name="description" content="$120K in a single month through Instagram. No paid ads, no sales team. ALO builds organic growth systems that compound. Apply for a free strategy call.">
+  <meta property="og:title" content="ALO | Organic Growth Systems for Businesses">
+  <meta property="og:description" content="I hit $120K in a month through Instagram. Organically. No paid ads, no sales team, no complicated funnels.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #0a0a0a;
+      --green: #42CE09;
+      --green-dark: #2d8f06;
+      --gold: #d4af37;
+      --white: #ffffff;
+      --gray: #a6a6a6;
+      --card-bg: rgba(255, 255, 255, 0.05);
+      --card-border: rgba(255, 255, 255, 0.1);
+      --font-head: 'Space Grotesk', sans-serif;
+      --font-body: 'Inter', sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--white);
+      font-family: var(--font-body);
+      font-weight: 400;
+      line-height: 1.6;
+      font-size: 17px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 32px;
+      background: rgba(10, 10, 10, 0.8);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      z-index: 1000;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .nav-logo {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 24px;
+      color: var(--white);
+      text-decoration: none;
+    }
+
+    .btn {
+      display: inline-block;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 15px;
+      color: var(--bg);
+      background: linear-gradient(135deg, var(--green), var(--green-dark));
+      padding: 14px 36px;
+      border-radius: 1000px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 0 30px rgba(66, 206, 9, 0.25);
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 50px rgba(66, 206, 9, 0.4);
+    }
+
+    .btn-nav { padding: 10px 28px; font-size: 14px; }
+
+    /* ── SECTION SHARED ── */
+    section { padding: 100px 0; }
+
+    .label {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--green);
+      margin-bottom: 16px;
+    }
+
+    h1, h2, h3 { font-family: var(--font-head); font-weight: 700; line-height: 1.15; }
+
+    h2 { font-size: 36px; margin-bottom: 24px; }
+
+    .body-text {
+      color: var(--gray);
+      max-width: 800px;
+      font-size: 17px;
+      line-height: 1.7;
+    }
+
+    .body-text p { margin-bottom: 20px; }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding-top: 70px;
+      background: radial-gradient(circle at 50% 0%, rgba(66, 206, 9, 0.1) 0%, var(--bg) 65%);
+    }
+
+    .hero-inner { max-width: 800px; }
+
+    .eyebrow {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--green);
+      margin-bottom: 24px;
+    }
+
+    .hero h1 {
+      font-size: 56px;
+      margin-bottom: 24px;
+      line-height: 1.1;
+    }
+
+    .hero-sub {
+      font-size: 20px;
+      color: var(--gray);
+      font-weight: 300;
+      max-width: 640px;
+      margin: 0 auto 40px;
+      line-height: 1.6;
+    }
+
+    .friction {
+      font-size: 13px;
+      color: var(--gray);
+      margin-top: 16px;
+    }
+
+    /* ── HERO ANIMATION ── */
+    .hero-inner { animation: fadeUp 0.8s ease-out; }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ── METRICS BAR ── */
+    .metrics {
+      padding: 60px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .metric-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 32px;
+      text-align: center;
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+    }
+
+    .metric-number {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 42px;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+
+    .metric-label {
+      font-size: 15px;
+      color: var(--gray);
+    }
+
+    /* ── PROBLEM ── */
+    .problem { border-top: 1px solid rgba(255, 255, 255, 0.05); }
+
+    .problem .body-text { margin-bottom: 32px; }
+
+    .pain-math {
+      background: #111;
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 32px;
+      font-family: 'Space Grotesk', monospace;
+      font-size: 16px;
+      line-height: 2;
+      color: var(--gray);
+      margin-bottom: 32px;
+      max-width: 800px;
+    }
+
+    .pain-math .total {
+      color: var(--white);
+      font-weight: 700;
+      font-size: 18px;
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .closer {
+      color: var(--white);
+      font-weight: 500;
+      font-size: 18px;
+      max-width: 800px;
+      line-height: 1.6;
+    }
+
+    .closer span { color: var(--green); }
+
+    /* ── SOLUTION ── */
+    .solution { text-align: center; }
+
+    .solution .body-text {
+      margin: 0 auto 48px;
+      text-align: left;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      text-align: left;
+    }
+
+    .feature-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 36px 28px;
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      transition: transform 0.3s, border-color 0.3s;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(66, 206, 9, 0.3);
+    }
+
+    .feature-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: rgba(66, 206, 9, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+
+    .feature-icon svg { width: 26px; height: 26px; stroke: var(--green); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+    .feature-card h3 {
+      font-size: 20px;
+      margin-bottom: 12px;
+    }
+
+    .feature-card p {
+      font-size: 15px;
+      color: var(--gray);
+      line-height: 1.6;
+    }
+
+    /* ── RESULTS ── */
+    .results-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-top: 16px;
+    }
+
+    .result-card {
+      background: #111;
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      padding: 36px;
+    }
+
+    .result-number {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 36px;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+
+    .result-text {
+      font-size: 15px;
+      color: var(--gray);
+      line-height: 1.5;
+    }
+
+    /* ── FOUNDER STORY ── */
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: start;
+    }
+
+    .story-text .body-text p { margin-bottom: 16px; }
+
+    .story-photo {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      aspect-ratio: 3 / 4;
+      background: #1a1a1a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--card-border);
+    }
+
+    .story-photo::after {
+      content: '';
+      position: absolute;
+      inset: -2px;
+      border-radius: 26px;
+      border: 2px solid rgba(66, 206, 9, 0.15);
+      pointer-events: none;
+    }
+
+    .photo-placeholder {
+      font-size: 14px;
+      color: var(--gray);
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* ── PROCESS ── */
+    .process { text-align: center; }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+      margin-top: 48px;
+      text-align: left;
+      position: relative;
+    }
+
+    .step { position: relative; }
+
+    .step-number {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      border: 2px solid var(--green);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 20px;
+      color: var(--white);
+      margin-bottom: 20px;
+    }
+
+    .step h3 { font-size: 22px; margin-bottom: 12px; }
+
+    .step p { font-size: 15px; color: var(--gray); line-height: 1.6; }
+
+    /* ── QUALIFICATION ── */
+    .qual-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      margin-top: 16px;
+    }
+
+    .qual-col {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 36px;
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+    }
+
+    .qual-col h3 {
+      font-size: 20px;
+      margin-bottom: 20px;
+    }
+
+    .qual-col.fit h3 { color: var(--green); }
+    .qual-col.not-fit h3 { color: #e05555; }
+
+    .qual-col ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .qual-col li {
+      font-size: 15px;
+      color: var(--gray);
+      line-height: 1.5;
+      padding-left: 28px;
+      position: relative;
+    }
+
+    .qual-col.fit li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 4px;
+      width: 16px;
+      height: 16px;
+      background: rgba(66, 206, 9, 0.15);
+      border-radius: 50%;
+    }
+
+    .qual-col.fit li::after {
+      content: '';
+      position: absolute;
+      left: 4px;
+      top: 8px;
+      width: 8px;
+      height: 4px;
+      border-left: 2px solid var(--green);
+      border-bottom: 2px solid var(--green);
+      transform: rotate(-45deg);
+    }
+
+    .qual-col.not-fit li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 4px;
+      width: 16px;
+      height: 16px;
+      background: rgba(224, 85, 85, 0.15);
+      border-radius: 50%;
+    }
+
+    .qual-col.not-fit li::after {
+      content: '\00D7';
+      position: absolute;
+      left: 3px;
+      top: -1px;
+      font-size: 16px;
+      color: #e05555;
+      font-weight: 700;
+    }
+
+    /* ── FAQ ── */
+    .faq-section { max-width: 800px; margin: 0 auto; }
+
+    .faq-item {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .faq-q {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 24px 0;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 17px;
+      color: var(--white);
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .faq-q:hover { color: var(--green); }
+
+    .faq-arrow {
+      flex-shrink: 0;
+      width: 20px;
+      height: 20px;
+      transition: transform 0.3s;
+    }
+
+    .faq-item.open .faq-arrow { transform: rotate(180deg); }
+
+    .faq-a {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease, padding 0.3s ease;
+    }
+
+    .faq-item.open .faq-a {
+      max-height: 300px;
+      padding-bottom: 24px;
+    }
+
+    .faq-a p {
+      font-size: 15px;
+      color: var(--gray);
+      line-height: 1.7;
+    }
+
+    /* ── FINAL CTA ── */
+    .final-cta {
+      text-align: center;
+      padding: 120px 0;
+      background: radial-gradient(circle at 50% 50%, rgba(66, 206, 9, 0.08) 0%, var(--bg) 65%);
+    }
+
+    .final-cta h2 { font-size: 42px; max-width: 700px; margin: 0 auto 20px; }
+
+    .final-cta .hero-sub { margin-bottom: 40px; }
+
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 30px rgba(66, 206, 9, 0.25); }
+      50% { box-shadow: 0 0 55px rgba(66, 206, 9, 0.45); }
+    }
+
+    .btn-pulse { animation: pulse 2.5s infinite ease-in-out; }
+
+    /* ── FOOTER ── */
+    footer {
+      padding: 40px 0;
+      text-align: center;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      font-size: 14px;
+      color: var(--gray);
+    }
+
+    footer a {
+      color: var(--gray);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    footer a:hover { color: var(--green); }
+
+    .footer-links { margin: 12px 0; display: flex; justify-content: center; gap: 24px; }
+
+    .footer-email { margin-top: 8px; }
+
+    /* ── MOBILE STICKY CTA ── */
+    .mobile-cta {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 12px 16px;
+      background: rgba(10, 10, 10, 0.95);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      z-index: 999;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .mobile-cta .btn { width: 100%; text-align: center; padding: 16px; font-size: 15px; }
+
+    /* ── SCROLL ANIMATIONS ── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 810px) {
+      section { padding: 64px 0; }
+
+      .hero h1 { font-size: 32px; }
+
+      h2 { font-size: 26px; }
+
+      .hero-sub { font-size: 17px; }
+
+      .metrics-grid { grid-template-columns: 1fr; }
+
+      .metric-number { font-size: 32px; }
+
+      .feature-grid { grid-template-columns: 1fr; }
+
+      .results-grid { grid-template-columns: 1fr; }
+
+      .result-number { font-size: 28px; }
+
+      .story-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .story-photo { order: -1; max-height: 320px; }
+
+      .steps { grid-template-columns: 1fr; gap: 40px; }
+
+      .qual-grid { grid-template-columns: 1fr; }
+
+      .final-cta h2 { font-size: 28px; }
+
+      .final-cta { padding: 80px 0 120px; }
+
+      .btn { padding: 16px 32px; font-size: 15px; }
+
+      .mobile-cta { display: block; }
+
+      nav { padding: 0 16px; }
+
+      .container { padding: 0 16px; }
+
+      body { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#" class="nav-logo">ALO &#127464;&#127474;</a>
+    <a href="#apply" class="btn btn-nav">Work With Me</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <p class="eyebrow">No paid ads. No sales team. No complicated funnels.</p>
+      <h1>I Hit $120K in a Month Through Instagram. Organically.</h1>
+      <p class="hero-sub">I build growth systems for businesses that want real customers&mdash;not rented attention. If you're tired of burning cash on ads that don't convert, we should talk.</p>
+      <a href="#apply" class="btn">See If You Qualify</a>
+      <p class="friction">Free 15-min strategy call. No pitch. No obligations. Seriously.</p>
+    </div>
+  </section>
+
+  <!-- METRICS BAR -->
+  <section class="metrics">
+    <div class="container">
+      <div class="metrics-grid">
+        <div class="metric-card reveal">
+          <div class="metric-number">$120K+</div>
+          <div class="metric-label">Collected in a single month</div>
+        </div>
+        <div class="metric-card reveal">
+          <div class="metric-number">50,000+</div>
+          <div class="metric-label">Instagram followers, built organically</div>
+        </div>
+        <div class="metric-card reveal">
+          <div class="metric-number">12.4M+</div>
+          <div class="metric-label">Impressions generated for clients</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section class="problem">
+    <div class="container">
+      <p class="label reveal">The Problem</p>
+      <h2 class="reveal">Your Marketing Is Expensive and It's Not Working</h2>
+      <div class="body-text reveal">
+        <p>Here's what most businesses are doing right now:</p>
+        <p>Spending $5K&ndash;$20K/month on ads. Getting leads that ghost. Paying an agency on retainer that sends you a report full of vanity metrics and tells you to "give it time."</p>
+        <p>Meanwhile, your cost per acquisition keeps climbing. Your close rate is flat. And the agency just renewed your contract for another 6 months.</p>
+        <p>Let's do the math.</p>
+      </div>
+      <div class="pain-math reveal">
+        $10K/mo ad spend &times; 12 months = $120,000/yr<br>
+        + $3K/mo agency retainer = $36,000/yr<br>
+        + Your time managing both = priceless headache
+        <div class="total">Total: $156,000+ per year on rented attention.</div>
+      </div>
+      <p class="closer reveal">What if you could build something that compounds&mdash;where every piece of content, every post, every system brings customers in without spending another dollar on ads?<br><br><span>That's not a hypothetical. That's what I did.</span></p>
+    </div>
+  </section>
+
+  <!-- SOLUTION -->
+  <section class="solution">
+    <div class="container">
+      <p class="label reveal">The Approach</p>
+      <h2 class="reveal">Organic Growth Systems That Actually Compound</h2>
+      <div class="body-text reveal" style="margin: 0 auto 48px;">
+        <p>I don't run your ads. I don't do "monthly retainers" where you're never sure what you're paying for.</p>
+        <p>I build growth infrastructure. The kind where a single Instagram post drives more qualified leads than a $5K ad campaign. The kind where your SEO brings in customers while you sleep. The kind where your content does the selling before the sales call even starts.</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          </div>
+          <h3>SEO Sprints</h3>
+          <p>21-day engagements with defined deliverables. You pay for work delivered, not hours billed. No retainers. No guessing.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h3>Organic Audience Systems</h3>
+          <p>Content frameworks, distribution strategies, and audience-building systems designed for Instagram, LinkedIn, and YouTube. Built to compound.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <h3>Conversion Infrastructure</h3>
+          <p>Landing pages, VSL frameworks, and email systems that turn attention into revenue. I've taken clients from a $4.00 CPA to $0.28.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section class="results">
+    <div class="container">
+      <p class="label reveal">Proof</p>
+      <h2 class="reveal">Numbers Don't Lie</h2>
+      <div class="results-grid">
+        <div class="result-card reveal">
+          <div class="result-number">5,405% ROI</div>
+          <p class="result-text">Generated for a single client through organic search</p>
+        </div>
+        <div class="result-card reveal">
+          <div class="result-number">85% Traffic Increase</div>
+          <p class="result-text">Achieved through SEO sprints, not paid campaigns</p>
+        </div>
+        <div class="result-card reveal">
+          <div class="result-number">$0.28 CPA</div>
+          <p class="result-text">Down from $4.00&mdash;a 93% reduction in acquisition cost</p>
+        </div>
+        <div class="result-card reveal">
+          <div class="result-number">5,000+ Leads</div>
+          <p class="result-text">Generated organically. No ad spend. No cold outreach.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOUNDER STORY -->
+  <section class="story">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-text">
+          <p class="label reveal">My Story</p>
+          <h2 class="reveal">From Mechanical Engineering to $120K Months</h2>
+          <div class="body-text reveal">
+            <p>I was studying Mechanical Engineering at Colorado School of Mines, playing football, doing what everyone expected.</p>
+            <p>Then I made a decision that confused a lot of people. I dropped out.</p>
+            <p>Not because I couldn't handle it. Because I saw what was possible with digital marketing&mdash;and I couldn't sit in a lecture hall while the opportunity was right there.</p>
+            <p>I started AccretionEngine, an SEO agency for SaaS companies. No connections. No funding. Just systems and work ethic. Within a few years, we'd generated 12.4 million impressions and 5,000+ leads for our clients&mdash;all organic.</p>
+            <p>Then I started building my own audience. Same approach. No ads. No sales team. Just content that actually helped people, posted consistently, distributed with intention.</p>
+            <p>One month I checked the numbers: $120,000 collected. Through Instagram. Organically.</p>
+            <p>Now I'm Head of Growth at Gen Y Solutions and Head of SEO at Ammo Studio. I still run Alo Media Group because I like working directly with founders who are tired of the agency game.</p>
+            <p>I'm from Cameroon originally. Grew up in Katy, Texas. I bring that same energy I had on the football field to everything I build&mdash;relentless, strategic, and always looking for the edge nobody else sees.</p>
+          </div>
+        </div>
+        <div class="story-photo reveal">
+          <div class="photo-placeholder">
+            <!-- Replace this div with an <img> tag -->
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#555" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            <p style="margin-top: 12px;">Add headshot here</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process">
+    <div class="container">
+      <p class="label reveal">Process</p>
+      <h2 class="reveal">How We Work Together</h2>
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step-number">01</div>
+          <h3>Strategy Call</h3>
+          <p>We get on a 15-minute call. You tell me where you are, where you want to be, and what's not working. If I can help, I'll tell you exactly how. If I can't, I'll tell you that too.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-number">02</div>
+          <h3>Custom Sprint Plan</h3>
+          <p>I map out a 21-day sprint tailored to your business. Specific deliverables. Specific timeline. You know exactly what you're getting before we start.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-number">03</div>
+          <h3>Execute &amp; Compound</h3>
+          <p>I build the systems, deliver the assets, and show you how to maintain the growth engine long after the sprint is over. No dependency. No retainer trap.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUALIFICATION -->
+  <section class="qualification">
+    <div class="container">
+      <p class="label reveal">Is This For You?</p>
+      <h2 class="reveal">This Isn't for Everyone</h2>
+      <div class="qual-grid">
+        <div class="qual-col fit reveal">
+          <h3>This is for you if:</h3>
+          <ul>
+            <li>You're done renting attention and want to own your audience</li>
+            <li>You're a founder or business owner doing $10K&ndash;$500K/month and know marketing should be working harder</li>
+            <li>You want systems that compound, not campaigns that expire</li>
+            <li>You value transparency&mdash;you want to know exactly what you're paying for and what you're getting</li>
+            <li>You're willing to invest in organic infrastructure that pays off for years</li>
+          </ul>
+        </div>
+        <div class="qual-col not-fit reveal">
+          <h3>This is NOT for you if:</h3>
+          <ul>
+            <li>You want overnight results with zero effort</li>
+            <li>You're looking for someone to "manage your socials" and post stock-photo carousels</li>
+            <li>You think throwing more money at ads is the answer</li>
+            <li>You're not willing to show up and actually implement</li>
+            <li>You want a cheap freelancer, not a growth partner</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="faq-section">
+        <p class="label reveal">Questions</p>
+        <h2 class="reveal">Straight Answers</h2>
+
+        <div class="faq-item reveal">
+          <button class="faq-q">
+            How is this different from hiring an SEO agency?
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a">
+            <p>Most agencies lock you into a 6-12 month retainer and do one-time work spread over months to justify the billing cycle. I do 21-day sprints. Defined scope, defined deliverables, defined timeline. You pay for output, not hours. And if we're done in 14 days, we're done in 14 days.</p>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-q">
+            Do you guarantee results?
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a">
+            <p>I don't sell guarantees. I sell proof. 5,405% ROI. 85% traffic increases. $0.28 CPAs. If my track record doesn't give you confidence, a guarantee wouldn't either.</p>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-q">
+            I don't have a big following. Can this still work?
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a">
+            <p>I started from zero. No connections, no audience, no trust fund. The systems I build are designed to work regardless of where you're starting. The compound effect kicks in faster than most people expect.</p>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-q">
+            What industries do you work with?
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a">
+            <p>I've worked mostly with SaaS companies and online businesses, but the organic growth principles apply broadly. If you sell something valuable and your audience is online, we can probably work together.</p>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-q">
+            What if I just did this myself with free content?
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a">
+            <p>If you could, you would have already.</p>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-q">
+            How much does it cost?
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a">
+            <p>It depends on the scope. That's what the strategy call is for&mdash;I'll tell you exactly what you need, what it costs, and whether it makes sense. No surprises.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final-cta" id="apply">
+    <div class="container">
+      <h2 class="reveal">Stop Paying for Attention You Could Be Earning</h2>
+      <p class="hero-sub reveal">I only take on a few clients at a time. If you're serious about building organic growth systems for your business, let's see if we're a fit.</p>
+      <a href="#apply" class="btn btn-pulse reveal">Apply for a Strategy Call</a>
+      <p class="friction reveal">Free. 15 minutes. No pitch, no pressure. Just clarity.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p><strong>ALO Media Group</strong> &nbsp;|&nbsp; Dallas, TX</p>
+      <div class="footer-links">
+        <a href="https://instagram.com/atchouangwa" target="_blank" rel="noopener">@atchouangwa</a>
+        <a href="https://linkedin.com/in/atchouangwa" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <p class="footer-email">Alex@alomediagroup.com</p>
+    </div>
+  </footer>
+
+  <!-- MOBILE STICKY CTA -->
+  <div class="mobile-cta">
+    <a href="#apply" class="btn">Apply Now</a>
+  </div>
+
+  <script>
+    // FAQ accordion
+    document.querySelectorAll('.faq-q').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var item = this.parentElement;
+        var isOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item').forEach(function(i) { i.classList.remove('open'); });
+        if (!isOpen) item.classList.add('open');
+      });
+    });
+
+    // Scroll reveal
+    var reveals = document.querySelectorAll('.reveal');
+    var observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    reveals.forEach(function(el) { observer.observe(el); });
+
+    // Hide mobile CTA when at top
+    var mobileCta = document.querySelector('.mobile-cta');
+    window.addEventListener('scroll', function() {
+      if (window.scrollY > 600) {
+        mobileCta.style.transform = 'translateY(0)';
+        mobileCta.style.opacity = '1';
+      } else {
+        mobileCta.style.transform = 'translateY(100%)';
+        mobileCta.style.opacity = '0';
+      }
+    });
+    mobileCta.style.transform = 'translateY(100%)';
+    mobileCta.style.opacity = '0';
+    mobileCta.style.transition = 'transform 0.3s, opacity 0.3s';
+  </script>
+
+</body>
+</html>
